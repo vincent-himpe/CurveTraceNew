@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la \"C:/GitHub/CurveTracer/Firmware\" && echo \"---REPO ROOT---\" && ls -la \"C:/GitHub/CurveTracer\")"
+    ]
+  }
+}
